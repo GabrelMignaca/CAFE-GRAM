@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+  /* 🎨 Paleta de cores - Padronizada a partir do primeiro código */
+  
+
+  /* 🔤 Fonte padrão */
+  --fonte-padrao: 'Roboto', sans-serif;
+  
+  /* 📏 Tamanhos de texto */
+  --tamanho-titulo: 20px;
+  --tamanho-texto: 16px;
+  
+  /* 📐 Layout e espaçamento */
+  --padding-padrao: 15px;
+  --border-radius-padrao: 12px;
+  --gap-padrao: 32px;
+}
+
+/* Base */
+body {
+  font-family: var(--fonte-padrao);
+  font-size: var(--tamanho-texto);
+  background-color: var(--cor-fundo);
+}
+
+h1, h2, h3 {
+  font-size: var(--tamanho-titulo);
+  font-weight: 700;
+}
+
+p {
+  font-size: var(--tamanho-texto);
+}
+
+/* Layout dos detalhes da receita */
+.detalhes-container {
+  display: flex;
+  gap: var(--gap-padrao);
+  margin: var(--gap-padrao);
+}
+
+.coluna-esquerda {
+  flex: 0 0 352px;
+  max-width: 352px;
+}
+
+.coluna-meio {
+  flex: 0 0 480px;
+  max-width: 480px;
+}
+
+.coluna-direita {
+  flex: 0 0 384px;
+  max-width: 384px;
+}
+
+/* Card da Receita */
+.card-receita {
+  background-color: var(--cor-card-receita);
+  border-radius: var(--border-radius-padrao);
+  padding: var(--padding-padrao);
+  color: var(--cor-fonte-branca);
+  box-shadow: 2px 2px 8px #ccc; /* Mantido o valor do segundo código para consistência */
+}
+
+.card-receita .conteudo {
+  padding: var(--padding-padrao);
+  text-align: left;
+}
+
+.card-receita img {
+  border-radius: 8px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+/* Estrelas de avaliação */
+.estrela {
+  color: #ccc;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.estrela.selecionada,
+.estrela.cheia {
+  color: var(--cor-estrela);
+}
+
+/* Botões */
+.btn-receita {
+  background-color: var(--cor-fonte-receita-btn);
+  color: var(--cor-fonte-branca);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-right: 10px;
+}
+
+.like-btn {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--cor-fonte-branca);
+  transition: 0.3s;
+}
+
+.like-btn.active {
+  color: var(--cor-vermelho-like);
+}
+
+.nota-btn {
+  width: 50px;
+  height: 40px;
+  margin: 5px;
+  border-radius: 8px;
+  background-color: var(--cor-btn-destaque);
+  color: var(--cor-fonte-branca);
+  border: none;
+  font-weight: bold;
+}
+
+.nota-btn.active {
+  background-color: var(--cor-font-menu);
+}
+
+/* Características (do segundo código) */
+.caracteristicas {
+  background: var(--cor-caracteristicas);
+  border-radius: var(--border-radius-padrao);
+  padding: var(--padding-padrao);
+  flex: 1;
+  color: var(--cor-caracteristicas-fonte);
+}
+
+.carac-num {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  margin: 2px;
+  text-align: center;
+  line-height: 28px;
+  border-radius: 6px;
+  background: var(--cor-carac-num-btn);
+  color: var(--cor-fonte-branca);
+  font-weight: bold;
+}
+
+.carac-num.selecionado {
+  background: var(--cor-carac-num-selecionado);
+}
+
+/* Observações */
+.observacoes {
+  background-color: var(--cor-menu-nav-cards);
+  color: var(--cor-fonte-branca);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 2px 2px 6px var(--cor-sombra);
+}
+
+.observacoes textarea {
+  color: var(--cor-fonte-branca);
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  resize: none;
+  min-height: 80px;
+  outline: none;
+  background-color: var(--cor-menu-nav-cards);
+}

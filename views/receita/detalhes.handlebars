@@ -1,0 +1,86 @@
+<main class="container my-5">
+  <div class="row justify-content-center align-items-stretch">
+    {{!-- Coluna 1 / Detalhes --}}
+    <div class="col-md-3">
+      <div class="card-receita mb-3 shadow">
+        <h5 class="text-center">{{receita.nome_receita}}</h5>
+        <img src="../../imagens/{{receita.imagem}}" alt="Café" class="img-fluid rounded-3 mb-2">
+
+        <!-- Avaliação -->
+        <div id="avaliacao" class="my-2 position-relative text-center">
+          <!-- Estrelas centralizadas -->
+          <div class="d-flex justify-content-center estrelas">
+            <span class="estrela" data-valor="1">
+              <img src="../../public/imagens/icones/estrelaGray.png" alt="1 estrela">
+            </span>
+            <span class="estrela" data-valor="2">
+              <img src="../../public/imagens/icones/estrelaGray.png" alt="2 estrelas">
+            </span>
+            <span class="estrela" data-valor="3">
+              <img src="../../public/imagens/icones/estrelaGray.png" alt="3 estrelas">
+            </span>
+            <span class="estrela" data-valor="4">
+              <img src="../../public/imagens/icones/estrelaGray.png" alt="4 estrelas">
+            </span>
+            <span class="estrela" data-valor="5">
+              <img src="../../public/imagens/icones/estrelaGray.png" alt="5 estrelas">
+            </span>
+          </div>
+          <!-- Coração alinhado à direita -->
+          <span class="like-btn position-absolute top-50 end-0 translate-middle-y" data-id="{{receita.id_receita}}">
+            <img src="../../public/imagens/icones/favoritar.png" alt="Favoritar">
+          </span>
+
+        </div>
+
+        <!-- Demais informações -->
+        <p><b>Café:</b> {{receita.nome_receita}}</p>
+        <p><b>Método:</b> {{receita.metodo}}</p>
+        <p><b>Despejos:</b> {{receita.despejos}}</p>
+        <p><b>Pré-infusão:</b> {{receita.pre_infusao}}</p>
+        <p><b>Volume:</b> {{receita.volume}}</p>
+        <p><b>Proporção:</b> {{receita.proporcao}}</p>
+        <p><b>Moagem:</b> {{receita.moagem}}</p>
+      </div>
+
+      <!-- Método de preparo -->
+      <div class="card-receita metodoPreparo shadow text-center">
+        <p><b>Metodo de preparo</b></p>
+        <p>{{receita.metodo_preparo}}</p>
+      </div>
+    </div>
+
+
+    {{!-- Coluna 2 / Características --}}
+    <div class="col-md-4 d-flex flex-column">
+      <div id="caracteristicas" class="card-caracteristicas mb-4 flex-grow-1">
+        <h4 class="mb-2">Características</h4>
+        {{#each caracteristicas}}
+        <p class="mt-2 mb-0"><b>{{this.nome}}</b></p>
+        <div class="d-flex" data-valor-preenchido="{{this.valor}}">
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="1">1</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="2">2</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="3">3</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="4">4</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="5">5</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="6">6</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="7">7</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="8">8</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="9">9</div>
+          <div class="nota-btn" data-caracteristica="{{this.nome}}" data-valor="10">10</div>
+        </div>
+        {{/each}}
+      </div>
+      <div class="observacoes">
+        <p><b>Observações:</b></p>
+        <textarea class="textarea-observacoes shadow" readonly>{{receita.observacao}}</textarea>
+      </div>
+    </div>
+
+    {{!-- Coluna 3 / Gráfico --}}
+    <div class="col-md-3 d-flex flex-column align-items-center">
+      <h5 class="mb-3">Perfil Sensorial</h5>
+      <canvas id="graficoRadar" width="250px" height="250px"></canvas>
+    </div>
+  </div>
+</main>

@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+  /* 🎨 Paleta de cores */
+ /* 🎨 Paleta de cores */
+  --cor-menu-nav-cards: #A78A6C;
+  --cor-font-menu: #4C231C;
+  --cor-fundo: #F5F3F0;
+  --cor-placeholder: #777777;
+  --cor-btn-destaque: #9E6849;
+
+  /* 🔤 Fonte padrão */
+  --fonte-padrao: 'Roboto', sans-serif;
+
+  /* 📏 Tamanhos de texto */
+  --tamanho-titulo: 20px;
+  --tamanho-texto: 16px;
+}
+
+body {
+  font-family: var(--fonte-padrao);
+  background-color: var(--cor-fundo);
+}
+
+/* Navbar */
+.bg-marrom {
+  background-color: var(--cor-menu-nav-cards);
+}
+
+.img-logo {
+  max-width: 90px;
+}
+
+/* Card da Receita */
+.card-receita {
+  background-color: var(--cor-menu-nav-cards);
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+}
+
+/* Estrelas de avaliação */
+.estrela {
+  color: #ccc;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 5px;
+  scale: 75%;
+}
+
+
+/* Botão de Like */
+.like-btn {
+  font-size: 2.5rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+
+/* Botões de nota */
+.nota-btn {
+  width: 32px;
+  height: 32px;
+  margin: 4px;
+  border-radius: 8px;
+  background-color: var(--cor-menu-nav-cards);
+  color: white;
+  border: none;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+}
+
+.nota-btn.active {
+  background-color: var(--cor-font-menu);
+}
+
+/* Card de Características */
+.card-caracteristicas {
+  padding: 15px;
+  color: var(--cor-font-menu);
+}
+
+/* Observações */
+.observacoes {
+  width: 100%;
+  color: var(--cor-font-menu);
+  border-radius: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.textarea-observacoes {
+  background-color: var(--cor-menu-nav-cards);
+  color: white;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  resize: none;
+  min-height: 80px;
+  outline: none;
+}
+
+
+#graficoRadar {
+  min-width: 250px;
+  min-height: 250px;
+}
+
+.metodoPreparo {
+  background-color: var(--cor-menu-nav-cards);
+  border-radius: 12px;
+  padding: 15px;
+  color: white;
+  margin-top: 15px;
+  height: 210px;
+  
+}
